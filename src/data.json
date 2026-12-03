@@ -2207,13 +2207,13 @@
       "link": "https://atlas.asteraplanejamento.com.br/app/ao-vivo/roda_do_planejador"
     },
     {
-      "id": "z-89870419491-1796387400000",
+      "id": "z-81730442538-1796387400000",
       "data": "2026-12-04",
       "inicio": "09:30",
       "fim": "10:30",
-      "nome": "Astera UP - Treinamento Quinzenal",
-      "tipo": "up",
-      "link": "https://atlas.asteraplanejamento.com.br/app/ao-vivo/astera-up"
+      "nome": "Astera Flow - Treinamento Semanal",
+      "tipo": "flow",
+      "link": "https://atlas.asteraplanejamento.com.br/app/ao-vivo/astera-flow"
     },
     {
       "id": "z-83645181724-1796655600000",
@@ -2232,15 +2232,6 @@
       "nome": "LCK LAB",
       "tipo": "lck",
       "link": "https://atlas.asteraplanejamento.com.br/app/ao-vivo/lck-captacao"
-    },
-    {
-      "id": "z-86192703847-1796749200000",
-      "data": "2026-12-08",
-      "inicio": "14:00",
-      "fim": "15:00",
-      "nome": "Call Quinzenal - Astera SEGUROS",
-      "tipo": "seguros",
-      "link": null
     },
     {
       "id": "z-89050522186-1796767200000",
@@ -2274,7 +2265,7 @@
       "data": "2026-12-11",
       "inicio": "09:30",
       "fim": "10:30",
-      "nome": "Astera Flow - Treinamento Quinzenal",
+      "nome": "Astera Flow - Treinamento Semanal",
       "tipo": "flow",
       "link": "https://atlas.asteraplanejamento.com.br/app/ao-vivo/astera-flow"
     },
@@ -2324,13 +2315,13 @@
       "link": "https://atlas.asteraplanejamento.com.br/app/ao-vivo/roda_do_planejador"
     },
     {
-      "id": "z-89870419491-1797597000000",
+      "id": "z-81730442538-1797597000000",
       "data": "2026-12-18",
       "inicio": "09:30",
       "fim": "10:30",
-      "nome": "Astera UP - Treinamento Quinzenal",
-      "tipo": "up",
-      "link": "https://atlas.asteraplanejamento.com.br/app/ao-vivo/astera-up"
+      "nome": "Astera Flow - Treinamento Semanal",
+      "tipo": "flow",
+      "link": "https://atlas.asteraplanejamento.com.br/app/ao-vivo/astera-flow"
     },
     {
       "id": "z-83645181724-1797865200000",
@@ -2349,15 +2340,6 @@
       "nome": "LCK LAB",
       "tipo": "lck",
       "link": "https://atlas.asteraplanejamento.com.br/app/ao-vivo/lck-captacao"
-    },
-    {
-      "id": "z-86192703847-1797958800000",
-      "data": "2026-12-22",
-      "inicio": "14:00",
-      "fim": "15:00",
-      "nome": "Call Quinzenal - Astera SEGUROS",
-      "tipo": "seguros",
-      "link": null
     },
     {
       "id": "z-89050522186-1797976800000",
@@ -2450,15 +2432,6 @@
       "link": "https://atlas.asteraplanejamento.com.br/app/ao-vivo/lck-captacao"
     },
     {
-      "id": "z-86192703847-1799168400000",
-      "data": "2027-01-05",
-      "inicio": "14:00",
-      "fim": "15:00",
-      "nome": "Call Quinzenal - Astera SEGUROS",
-      "tipo": "seguros",
-      "link": null
-    },
-    {
       "id": "z-89050522186-1799186400000",
       "data": "2027-01-05",
       "inicio": "19:00",
@@ -2490,7 +2463,7 @@
       "data": "2027-01-08",
       "inicio": "09:30",
       "fim": "10:30",
-      "nome": "Astera Flow - Treinamento Quinzenal",
+      "nome": "Astera Flow - Treinamento Semanal",
       "tipo": "flow",
       "link": "https://atlas.asteraplanejamento.com.br/app/ao-vivo/astera-flow"
     },
@@ -2540,13 +2513,13 @@
       "link": "https://atlas.asteraplanejamento.com.br/app/ao-vivo/roda_do_planejador"
     },
     {
-      "id": "z-89870419491-1800016200000",
+      "id": "z-81730442538-1800016200000",
       "data": "2027-01-15",
       "inicio": "09:30",
       "fim": "10:30",
-      "nome": "Astera UP - Treinamento Quinzenal",
-      "tipo": "up",
-      "link": "https://atlas.asteraplanejamento.com.br/app/ao-vivo/astera-up"
+      "nome": "Astera Flow - Treinamento Semanal",
+      "tipo": "flow",
+      "link": "https://atlas.asteraplanejamento.com.br/app/ao-vivo/astera-flow"
     },
     {
       "id": "z-83645181724-1800284400000",
@@ -2565,15 +2538,6 @@
       "nome": "LCK LAB",
       "tipo": "lck",
       "link": "https://atlas.asteraplanejamento.com.br/app/ao-vivo/lck-captacao"
-    },
-    {
-      "id": "z-86192703847-1800378000000",
-      "data": "2027-01-19",
-      "inicio": "14:00",
-      "fim": "15:00",
-      "nome": "Call Quinzenal - Astera SEGUROS",
-      "tipo": "seguros",
-      "link": null
     },
     {
       "id": "z-89050522186-1800396000000",
@@ -2607,7 +2571,7 @@
       "data": "2027-01-22",
       "inicio": "09:30",
       "fim": "10:30",
-      "nome": "Astera Flow - Treinamento Quinzenal",
+      "nome": "Astera Flow - Treinamento Semanal",
       "tipo": "flow",
       "link": "https://atlas.asteraplanejamento.com.br/app/ao-vivo/astera-flow"
     },
@@ -2657,13 +2621,13 @@
       "link": "https://atlas.asteraplanejamento.com.br/app/ao-vivo/roda_do_planejador"
     },
     {
-      "id": "z-89870419491-1801225800000",
+      "id": "z-81730442538-1801225800000",
       "data": "2027-01-29",
       "inicio": "09:30",
       "fim": "10:30",
-      "nome": "Astera UP - Treinamento Quinzenal",
-      "tipo": "up",
-      "link": "https://atlas.asteraplanejamento.com.br/app/ao-vivo/astera-up"
+      "nome": "Astera Flow - Treinamento Semanal",
+      "tipo": "flow",
+      "link": "https://atlas.asteraplanejamento.com.br/app/ao-vivo/astera-flow"
     },
     {
       "id": "z-83645181724-1801494000000",
@@ -2682,15 +2646,6 @@
       "nome": "LCK LAB",
       "tipo": "lck",
       "link": "https://atlas.asteraplanejamento.com.br/app/ao-vivo/lck-captacao"
-    },
-    {
-      "id": "z-86192703847-1801587600000",
-      "data": "2027-02-02",
-      "inicio": "14:00",
-      "fim": "15:00",
-      "nome": "Call Quinzenal - Astera SEGUROS",
-      "tipo": "seguros",
-      "link": null
     },
     {
       "id": "z-89050522186-1801605600000",
@@ -2724,7 +2679,7 @@
       "data": "2027-02-05",
       "inicio": "09:30",
       "fim": "10:30",
-      "nome": "Astera Flow - Treinamento Quinzenal",
+      "nome": "Astera Flow - Treinamento Semanal",
       "tipo": "flow",
       "link": "https://atlas.asteraplanejamento.com.br/app/ao-vivo/astera-flow"
     },
@@ -2774,13 +2729,13 @@
       "link": "https://atlas.asteraplanejamento.com.br/app/ao-vivo/roda_do_planejador"
     },
     {
-      "id": "z-89870419491-1802435400000",
+      "id": "z-81730442538-1802435400000",
       "data": "2027-02-12",
       "inicio": "09:30",
       "fim": "10:30",
-      "nome": "Astera UP - Treinamento Quinzenal",
-      "tipo": "up",
-      "link": "https://atlas.asteraplanejamento.com.br/app/ao-vivo/astera-up"
+      "nome": "Astera Flow - Treinamento Semanal",
+      "tipo": "flow",
+      "link": "https://atlas.asteraplanejamento.com.br/app/ao-vivo/astera-flow"
     },
     {
       "id": "z-83645181724-1802703600000",
@@ -2799,15 +2754,6 @@
       "nome": "LCK LAB",
       "tipo": "lck",
       "link": "https://atlas.asteraplanejamento.com.br/app/ao-vivo/lck-captacao"
-    },
-    {
-      "id": "z-86192703847-1802797200000",
-      "data": "2027-02-16",
-      "inicio": "14:00",
-      "fim": "15:00",
-      "nome": "Call Quinzenal - Astera SEGUROS",
-      "tipo": "seguros",
-      "link": null
     },
     {
       "id": "z-89050522186-1802815200000",
@@ -2841,7 +2787,7 @@
       "data": "2027-02-19",
       "inicio": "09:30",
       "fim": "10:30",
-      "nome": "Astera Flow - Treinamento Quinzenal",
+      "nome": "Astera Flow - Treinamento Semanal",
       "tipo": "flow",
       "link": "https://atlas.asteraplanejamento.com.br/app/ao-vivo/astera-flow"
     },
@@ -2891,13 +2837,13 @@
       "link": "https://atlas.asteraplanejamento.com.br/app/ao-vivo/roda_do_planejador"
     },
     {
-      "id": "z-89870419491-1803645000000",
+      "id": "z-81730442538-1803645000000",
       "data": "2027-02-26",
       "inicio": "09:30",
       "fim": "10:30",
-      "nome": "Astera UP - Treinamento Quinzenal",
-      "tipo": "up",
-      "link": "https://atlas.asteraplanejamento.com.br/app/ao-vivo/astera-up"
+      "nome": "Astera Flow - Treinamento Semanal",
+      "tipo": "flow",
+      "link": "https://atlas.asteraplanejamento.com.br/app/ao-vivo/astera-flow"
     },
     {
       "id": "z-83645181724-1803913200000",
@@ -2916,15 +2862,6 @@
       "nome": "LCK LAB",
       "tipo": "lck",
       "link": "https://atlas.asteraplanejamento.com.br/app/ao-vivo/lck-captacao"
-    },
-    {
-      "id": "z-86192703847-1804006800000",
-      "data": "2027-03-02",
-      "inicio": "14:00",
-      "fim": "15:00",
-      "nome": "Call Quinzenal - Astera SEGUROS",
-      "tipo": "seguros",
-      "link": null
     },
     {
       "id": "z-89050522186-1804024800000",
