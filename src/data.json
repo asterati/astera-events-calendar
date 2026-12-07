@@ -2198,24 +2198,6 @@
       "link": null
     },
     {
-      "id": "z-83645181724-1796655600000",
-      "data": "2026-12-07",
-      "inicio": "12:00",
-      "fim": "13:00",
-      "nome": "Demonstração e FAQ - APP Kosmo",
-      "tipo": "kosmo",
-      "link": "https://atlas.asteraplanejamento.com.br/app/ao-vivo/kosmo-demo-faq"
-    },
-    {
-      "id": "z-81826295067-1796662800000",
-      "data": "2026-12-07",
-      "inicio": "14:00",
-      "fim": "15:00",
-      "nome": "LCK LAB",
-      "tipo": "lck",
-      "link": "https://atlas.asteraplanejamento.com.br/app/ao-vivo/lck-captacao"
-    },
-    {
       "id": "z-89050522186-1796767200000",
       "data": "2026-12-08",
       "inicio": "19:00",
