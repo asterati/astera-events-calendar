@@ -2198,15 +2198,6 @@
       "link": null
     },
     {
-      "id": "z-83645181724-1797260400000",
-      "data": "2026-12-14",
-      "inicio": "12:00",
-      "fim": "13:00",
-      "nome": "Demonstração e FAQ - APP Kosmo",
-      "tipo": "kosmo",
-      "link": "https://atlas.asteraplanejamento.com.br/app/ao-vivo/kosmo-demo-faq"
-    },
-    {
       "id": "z-89050522186-1797372000000",
       "data": "2026-12-15",
       "inicio": "19:00",
@@ -2880,6 +2871,24 @@
       "nome": "Astera Flow - Treinamento Semanal",
       "tipo": "flow",
       "link": "https://atlas.asteraplanejamento.com.br/app/ao-vivo/astera-flow"
+    },
+    {
+      "id": "z-83645181724-1805122800000",
+      "data": "2027-03-15",
+      "inicio": "12:00",
+      "fim": "13:00",
+      "nome": "Demonstração e FAQ - APP Kosmo",
+      "tipo": "kosmo",
+      "link": "https://atlas.asteraplanejamento.com.br/app/ao-vivo/kosmo-demo-faq"
+    },
+    {
+      "id": "z-81826295067-1805130000000",
+      "data": "2027-03-15",
+      "inicio": "14:00",
+      "fim": "15:00",
+      "nome": "LCK LAB",
+      "tipo": "lck",
+      "link": "https://atlas.asteraplanejamento.com.br/app/ao-vivo/lck-captacao"
     }
   ]
 }
