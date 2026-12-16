@@ -2198,15 +2198,6 @@
       "link": null
     },
     {
-      "id": "z-89050522186-1797372000000",
-      "data": "2026-12-15",
-      "inicio": "19:00",
-      "fim": "21:00",
-      "nome": "Mentoria Rota do Planejador Financeiro - ASTERA",
-      "tipo": "mentoria",
-      "link": "https://atlas.asteraplanejamento.com.br/app/ao-vivo/mentoriarpf"
-    },
-    {
       "id": "z-81429384379-1797426000000",
       "data": "2026-12-16",
       "inicio": "10:00",
@@ -2889,6 +2880,15 @@
       "nome": "LCK LAB",
       "tipo": "lck",
       "link": "https://atlas.asteraplanejamento.com.br/app/ao-vivo/lck-captacao"
+    },
+    {
+      "id": "z-89050522186-1805234400000",
+      "data": "2027-03-16",
+      "inicio": "19:00",
+      "fim": "21:00",
+      "nome": "Mentoria Rota do Planejador Financeiro - ASTERA",
+      "tipo": "mentoria",
+      "link": "https://atlas.asteraplanejamento.com.br/app/ao-vivo/mentoriarpf"
     }
   ]
 }
