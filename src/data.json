@@ -2198,24 +2198,6 @@
       "link": null
     },
     {
-      "id": "z-82647565236-1797544800000",
-      "data": "2026-12-17",
-      "inicio": "19:00",
-      "fim": "20:00",
-      "nome": "Clínica do Planejador",
-      "tipo": "clinica",
-      "link": "https://atlas.asteraplanejamento.com.br/app/ao-vivo/roda_do_planejador"
-    },
-    {
-      "id": "z-81730442538-1797597000000",
-      "data": "2026-12-18",
-      "inicio": "09:30",
-      "fim": "10:30",
-      "nome": "Astera Flow - Treinamento Semanal",
-      "tipo": "flow",
-      "link": "https://atlas.asteraplanejamento.com.br/app/ao-vivo/astera-flow"
-    },
-    {
       "id": "z-83645181724-1797865200000",
       "data": "2026-12-21",
       "inicio": "12:00",
@@ -2880,6 +2862,15 @@
       "nome": "ASTERA LAB",
       "tipo": "lab",
       "link": "https://atlas.asteraplanejamento.com.br/app/ao-vivo/astera-lab"
+    },
+    {
+      "id": "z-82647565236-1805407200000",
+      "data": "2027-03-18",
+      "inicio": "19:00",
+      "fim": "20:00",
+      "nome": "Clínica do Planejador",
+      "tipo": "clinica",
+      "link": "https://atlas.asteraplanejamento.com.br/app/ao-vivo/roda_do_planejador"
     }
   ]
 }
