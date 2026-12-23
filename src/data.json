@@ -2198,24 +2198,6 @@
       "link": null
     },
     {
-      "id": "z-89050522186-1797976800000",
-      "data": "2026-12-22",
-      "inicio": "19:00",
-      "fim": "21:00",
-      "nome": "Mentoria Rota do Planejador Financeiro - ASTERA",
-      "tipo": "mentoria",
-      "link": "https://atlas.asteraplanejamento.com.br/app/ao-vivo/mentoriarpf"
-    },
-    {
-      "id": "z-81429384379-1798030800000",
-      "data": "2026-12-23",
-      "inicio": "10:00",
-      "fim": "11:00",
-      "nome": "ASTERA LAB",
-      "tipo": "lab",
-      "link": "https://atlas.asteraplanejamento.com.br/app/ao-vivo/astera-lab"
-    },
-    {
       "id": "z-82647565236-1798149600000",
       "data": "2026-12-24",
       "inicio": "19:00",
@@ -2871,6 +2853,15 @@
       "nome": "Demonstração e FAQ - APP Kosmo",
       "tipo": "kosmo",
       "link": "https://atlas.asteraplanejamento.com.br/app/ao-vivo/kosmo-demo-faq"
+    },
+    {
+      "id": "z-89050522186-1805839200000",
+      "data": "2027-03-23",
+      "inicio": "19:00",
+      "fim": "21:00",
+      "nome": "Mentoria Rota do Planejador Financeiro - ASTERA",
+      "tipo": "mentoria",
+      "link": "https://atlas.asteraplanejamento.com.br/app/ao-vivo/mentoriarpf"
     }
   ]
 }
