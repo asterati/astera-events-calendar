@@ -2198,15 +2198,6 @@
       "link": null
     },
     {
-      "id": "z-82647565236-1798149600000",
-      "data": "2026-12-24",
-      "inicio": "19:00",
-      "fim": "20:00",
-      "nome": "Clínica do Planejador",
-      "tipo": "clinica",
-      "link": "https://atlas.asteraplanejamento.com.br/app/ao-vivo/roda_do_planejador"
-    },
-    {
       "id": "z-83645181724-1798470000000",
       "data": "2026-12-28",
       "inicio": "12:00",
@@ -2880,6 +2871,15 @@
       "nome": "Astera - Updates de Investimentos",
       "tipo": "updates",
       "link": "https://atlas.asteraplanejamento.com.br/app/ao-vivo/astera-updates-investimentos"
+    },
+    {
+      "id": "z-82647565236-1806012000000",
+      "data": "2027-03-25",
+      "inicio": "19:00",
+      "fim": "20:00",
+      "nome": "Clínica do Planejador",
+      "tipo": "clinica",
+      "link": "https://atlas.asteraplanejamento.com.br/app/ao-vivo/roda_do_planejador"
     }
   ]
 }
