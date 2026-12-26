@@ -2880,6 +2880,15 @@
       "nome": "Clínica do Planejador",
       "tipo": "clinica",
       "link": "https://atlas.asteraplanejamento.com.br/app/ao-vivo/roda_do_planejador"
+    },
+    {
+      "id": "z-81730442538-1806064200000",
+      "data": "2027-03-26",
+      "inicio": "09:30",
+      "fim": "10:30",
+      "nome": "Astera Flow - Treinamento Semanal",
+      "tipo": "flow",
+      "link": "https://atlas.asteraplanejamento.com.br/app/ao-vivo/astera-flow"
     }
   ]
 }
