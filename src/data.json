@@ -2198,15 +2198,6 @@
       "link": null
     },
     {
-      "id": "z-86388874820-1798660800000",
-      "data": "2026-12-30",
-      "inicio": "17:00",
-      "fim": "18:00",
-      "nome": "Astera - Updates de Investimentos",
-      "tipo": "updates",
-      "link": "https://atlas.asteraplanejamento.com.br/app/ao-vivo/astera-updates-investimentos"
-    },
-    {
       "id": "z-82647565236-1798754400000",
       "data": "2026-12-31",
       "inicio": "19:00",
@@ -2889,6 +2880,15 @@
       "nome": "Mentoria Rota do Planejador Financeiro - ASTERA",
       "tipo": "mentoria",
       "link": "https://atlas.asteraplanejamento.com.br/app/ao-vivo/mentoriarpf"
+    },
+    {
+      "id": "z-81429384379-1806498000000",
+      "data": "2027-03-31",
+      "inicio": "10:00",
+      "fim": "11:00",
+      "nome": "ASTERA LAB",
+      "tipo": "lab",
+      "link": "https://atlas.asteraplanejamento.com.br/app/ao-vivo/astera-lab"
     }
   ]
 }
