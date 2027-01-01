@@ -2198,15 +2198,6 @@
       "link": null
     },
     {
-      "id": "z-82647565236-1798754400000",
-      "data": "2026-12-31",
-      "inicio": "19:00",
-      "fim": "20:00",
-      "nome": "Clínica do Planejador",
-      "tipo": "clinica",
-      "link": "https://atlas.asteraplanejamento.com.br/app/ao-vivo/roda_do_planejador"
-    },
-    {
       "id": "z-83645181724-1799074800000",
       "data": "2027-01-04",
       "inicio": "12:00",
@@ -2889,6 +2880,15 @@
       "nome": "ASTERA LAB",
       "tipo": "lab",
       "link": "https://atlas.asteraplanejamento.com.br/app/ao-vivo/astera-lab"
+    },
+    {
+      "id": "z-82647565236-1806616800000",
+      "data": "2027-04-01",
+      "inicio": "19:00",
+      "fim": "20:00",
+      "nome": "Clínica do Planejador",
+      "tipo": "clinica",
+      "link": "https://atlas.asteraplanejamento.com.br/app/ao-vivo/roda_do_planejador"
     }
   ]
 }
